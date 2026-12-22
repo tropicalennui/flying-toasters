@@ -1,37 +1,49 @@
 # Flying Toasters
 
-Winged toasters and toast fly across every monitor when you leave your computer alone. A little nostalgia for GNOME, which has no screensavers of its own.
+Winged toasters and toast fly across your monitors when you leave your computer alone, just like in the 90s. A little bit of nostalgia for GNOME, which doesn't ship with any screensaver functionality.
 
 ![Winged toasters and slices of toast flying across a black screen](art/flying.webp)
 
 ## What it does
 
-- Starts after 2 minutes idle and covers every monitor.
-- Closes on any key, click, scroll or deliberate mouse movement. A bump of the desk doesn't count.
-- Stays away while an app is keeping the screen awake, such as a playing video.
-- Closes when GNOME blanks the screen, and never changes GNOME's own blank, lock or suspend settings.
+ wit- Starts after the configured idle time.
+- Closes on any key, click, scroll or deliberate mouse movement. A bump of the desk shouldn't count.
+- Won't interrupt while an app is keeping the screen awake, like when playing a video.
+- Stops when GNOME blanks the screen.
 
-It isn't a lock screen and gives no security. If you need one, turn on GNOME's screen lock.
+It isn't a lock screen and gives no security. If you need one, use GNOME's screen lock feature.
 
 ## Install
 
-It's been tested on Ubuntu 26.04 with GNOME 50 on Wayland. Other recent GNOME desktops may work. It needs Python 3, GTK 4 and libadwaita:
+This project has been tested on Ubuntu 26.04 with GNOME 50 on Wayland. It's not guaranteed to work on any other configuration.
+
+1. **Download it.** On this page, choose **Code → Download ZIP** and extract it. Or, if you use Git:
+
+   ```sh
+   git clone https://github.com/tropicalennui/flying-toasters.git
+   ```
+
+2. **Run the installer.** Open a terminal in the extracted folder and run:
+
+   ```sh
+   ./install.sh
+   ```
+
+That's usually it. The installer checks that you have everything it needs. If something's missing, it stops without changing anything and shows you the command to run, which on Ubuntu is:
 
 ```sh
 sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1
 ```
 
-Download or clone this repository, then run this from its folder:
+Run that, then run `./install.sh` again.
 
-```sh
-./install.sh
-```
+It installs to `~/.local/share/flying-toasters`, so the installer doesn't need `sudo`. You can delete the download afterwards.
 
-It installs only for you, inside your home folder, and doesn't need `sudo`. To update, get the new version and run `./install.sh` again.
+To update, download the new version and run `./install.sh` again. Your settings are kept.
 
 ## Use
 
-It starts by itself when you log in. Open **Flying Toasters** from your apps to change the settings or see a preview. Right-click its icon and choose **Show Toasters Now** to skip the settings.
+It starts by itself when you log in. Open **Flying Toasters** from your apps to change the settings or see a preview. Right-click the app icon and choose **Show Toasters Now** to skip the settings.
 
 ![The settings window](art/settings.png)
 
@@ -56,7 +68,7 @@ The artwork is a 3D model in `art/toaster.frag`. After changing it, redraw the p
 
 ## Credits
 
-Inspired by the flying toasters in Berkeley Systems' After Dark. The artwork and code here are original, and this project isn't connected with After Dark or its owners.
+Inspired by the flying toasters in Berkeley Systems' After Dark. The artwork and code here are original. This project isn't connected with After Dark or its owners.
 
 ## Licence
 

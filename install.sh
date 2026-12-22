@@ -67,3 +67,5 @@ else
     echo "The toasters will fly after 2 minutes idle, unless you've changed the setting."
 fi
 echo "To remove it: \"$app/uninstall.sh\""
+# A Git clone is probably someone's working copy, so only say this for a plain download.
+if [ ! -e "$here/.git" ]; then echo "You can delete this folder now."; fi
