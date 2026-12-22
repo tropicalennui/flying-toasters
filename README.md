@@ -1,12 +1,12 @@
 # Flying Toasters
 
-Winged toasters and toast fly across your monitors when you leave your computer alone, just like in the 90s. A little bit of nostalgia for GNOME, which doesn't ship with any screensaver functionality.
+Winged toasters and toast fly across your monitors when you leave your computer alone, just like in the 90s. Because GNOME doesn't do screensavers, and I think it should.
 
 ![Winged toasters and slices of toast flying across a black screen](art/flying.webp)
 
 ## What it does
 
- wit- Starts after the configured idle time.
+ Starts after the configured idle time.
 - Closes on any key, click, scroll or deliberate mouse movement. A bump of the desk shouldn't count.
 - Won't interrupt while an app is keeping the screen awake, like when playing a video.
 - Stops when GNOME blanks the screen.
@@ -43,11 +43,15 @@ To update, download the new version and run `./install.sh` again. Your settings 
 
 ## Use
 
-It starts by itself when you log in. Open **Flying Toasters** from your apps to change the settings or see a preview. Right-click the app icon and choose **Show Toasters Now** to skip the settings.
+The toasters start by themselves when you've been away for a while.
+
+- **Change the settings:** open **Flying Toasters** from your apps.
+- **See them now:** click **Preview** in the settings, or right-click the app icon and choose **Show Toasters Now**.
+- **Turn them off:** switch off **Release the toasters** in the settings.
 
 ![The settings window](art/settings.png)
 
-The window also shows GNOME's own screen blank and lock settings, and warns you if the screen would go blank before the toasters start.
+The **Screen** options are GNOME's own settings. They're included here so you can make sure the toasters start before the screen goes blank.
 
 ## Uninstall
 
