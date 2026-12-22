@@ -1,0 +1,18 @@
+#!/bin/sh
+# Runs Flying Toasters from wherever this file is.
+#   flying-toasters settings open the settings window
+#   flying-toasters play     show the toasters now
+#   flying-toasters watch    wait in the background (this is what runs at login)
+here=$(dirname "$(readlink -f "$0")")
+export PYTHONPATH="$here" PYTHONDONTWRITEBYTECODE=1
+if [ "$1" = watch ]; then
+    # If the watcher ever crashes, start it again. A normal stop ends the loop.
+    trap 'kill "$pid" 2>/dev/null; wait "$pid"; exit 0' INT TERM
+    while :; do
+        python3 -m flying_toasters "$@" &
+        pid=$!
+        wait "$pid" && exit 0
+        sleep 5
+    done
+fi
+exec python3 -m flying_toasters "$@"
