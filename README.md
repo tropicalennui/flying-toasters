@@ -2,7 +2,7 @@
 
 Winged toasters and toast fly across every monitor when you leave your computer alone. A little nostalgia for GNOME, which has no screensavers of its own.
 
-![A winged toaster with two slices of toast](art/sample_toaster.png)
+![Winged toasters and slices of toast flying across a black screen](art/flying.webp)
 
 ## What it does
 
@@ -52,7 +52,7 @@ This removes everything, including the settings.
 python3 -m unittest discover -s tests -t .    # run the tests
 ```
 
-The artwork is a 3D model in `art/toaster.frag`. After changing it, redraw the pictures with `python3 art/render_toaster.py flying_toasters/assets --frames` (needs `python3-pil`).
+The artwork is a 3D model in `art/toaster.frag`. After changing it, redraw the pictures with `python3 art/render_toaster.py flying_toasters/assets --frames` and the animation above with `python3 art/make_animation.py art/flying.webp`. Both need `python3-pil`.
 
 ## Credits
 
